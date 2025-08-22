@@ -3,7 +3,7 @@ import requests
 import time
 
 # STEP 1: SETUP
-API_KEY = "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"
+API_KEY = ""
 API_URL = "https://openrouter.ai/api/v1/chat/completions"
 MODEL = "mistralai/mixtral-8x7b-instruct"
 
@@ -144,3 +144,4 @@ def run_classification(input_file="scraped_data.csv", output_file="profiling_res
 # RUN MAIN
 if __name__ == "__main__":
     run_classification()
+
